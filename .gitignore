@@ -1,0 +1,26 @@
+# Provided dataset, not redistributed
+data/train-test.csv
+data/validation.csv
+data/validation-predictions-template.csv
+data/december-chart-inputs.csv
+
+# Generated intermediate output
+eda_output/
+diagnostico/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
